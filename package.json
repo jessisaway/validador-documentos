@@ -1,0 +1,1 @@
+{"name":"pix-classifier","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node src/cli.js","test":"node --test"}}
